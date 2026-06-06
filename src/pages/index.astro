@@ -45,6 +45,18 @@
 					delicada flor. Nada melhor para expressar o incrível florescimento da Internet.
 				</p>
 			</section>
+
+			<section class="archive-link" aria-labelledby="archive-link-title">
+				<p class="eyebrow">Arquivo antigo</p>
+				<h2 id="archive-link-title">Gerir Ideias</h2>
+				<p>
+					Um registro de textos antigos, ideias e caminhos que ajudam a contar a história deste barbante
+					digital.
+				</p>
+				<a href="https://gerirideias.wordpress.com/" target="_blank" rel="noreferrer">
+					Visitar o blog antigo
+				</a>
+			</section>
 		</main>
 	</body>
 </html>
@@ -74,7 +86,8 @@
 	}
 
 	.hero,
-	.internet-vision {
+	.internet-vision,
+	.archive-link {
 		width: min(100%, 920px);
 	}
 
@@ -141,12 +154,41 @@
 		border-top: 1px solid rgba(255, 255, 255, 0.22);
 	}
 
+	.archive-link {
+		padding: 56px 0 96px;
+		border-top: 1px solid rgba(255, 255, 255, 0.22);
+	}
+
 	.internet-vision > p:not(.eyebrow):not(.lead) {
 		margin: 28px 0 0;
 		max-width: 760px;
 		color: #e7f1ff;
 		font-size: clamp(1rem, 2.1vw, 1.18rem);
 		line-height: 1.75;
+	}
+
+	.archive-link p:not(.eyebrow) {
+		margin: 0;
+		max-width: 680px;
+		color: #e7f1ff;
+		font-size: clamp(1rem, 2.1vw, 1.18rem);
+		line-height: 1.75;
+	}
+
+	.archive-link a {
+		display: inline-flex;
+		align-items: center;
+		margin-top: 28px;
+		padding: 12px 18px;
+		border: 1px solid rgba(255, 255, 255, 0.36);
+		border-radius: 6px;
+		color: #ffffff;
+		font-weight: 700;
+		text-decoration: none;
+	}
+
+	.archive-link a:hover {
+		background: rgba(255, 255, 255, 0.12);
 	}
 
 	figure {
